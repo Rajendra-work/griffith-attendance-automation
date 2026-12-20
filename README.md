@@ -13,7 +13,7 @@ The solution standardises event creation and provides two attendance capture pat
 
 ## System architecture
 
-![System architecture showing event registration, dynamic QR generation, two attendance workflows, shared attendance storage and Power BI reporting](images/system-architecture.png)
+![System architecture showing event registration, dynamic QR generation, two attendance workflows, shared attendance storage and Power BI reporting](system-architecture.png)
 
 Three event-driven Power Automate workflows connect the components:
 
@@ -23,7 +23,7 @@ Three event-driven Power Automate workflows connect the components:
 | QR attendance | Processes a submitted student form, retrieves registered events, compares Event IDs, enriches matching records and inserts an attendance row with `EntryType = QR`. |
 | Manual attendance | Provides organiser-entered fallback processing; uses the same event lookup and shared attendance table with `EntryType = Manual`. |
 
-[Read the technical workflow details and data model](docs/technical-workflows.md).
+[Read the technical workflow details and data model](technical-workflows.md).
 
 ## My individual contributions
 
