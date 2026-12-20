@@ -77,6 +77,32 @@ An attendance record represents a submitted attendance entry, not necessarily a 
 
 The demonstration figures were calculated from the event and attendance spreadsheets. The original records are not included in this repository.
 
+## Power BI Dashboard
+
+### Attendance Overview
+
+![Attendance Overview](dashboard-overview.png)
+
+Provides an overview of registered events, attendance records,
+distinct student email values, QR adoption and campus participation.
+
+### Attendance Trends
+
+![Attendance Trends](dashboard-trends.png)
+
+Analyses monthly attendance, trimester trends and participation
+across academic periods.
+
+### Insights & Recommendations
+
+![Insights and Recommendations](dashboard-insights.png)
+
+Translates analytical findings into actionable recommendations
+for event planning, attendance automation and data quality.
+
+> Figures are derived from a demonstration dataset and do not
+> represent verified university-wide performance.
+
 ## Testing and delivery
 
 The team conducted unit, integration and user acceptance testing of event registration, QR and manual attendance collection, data storage, automated notifications and Power BI reporting.
